@@ -70,5 +70,24 @@ YES　を押下してください。
 ![image](https://user-images.githubusercontent.com/8575906/145519214-14c87475-7a41-4996-9e0f-58938bc94814.png)
 
 
+## Issue タブ
+
+こちらが、GitHubでプロジェクト管理する際の チケット　の単位になります。
+
+![image](https://user-images.githubusercontent.com/8575906/145519624-52e17620-4ee3-4263-a028-40ea3dabd8aa.png)
+
+まずは、 New Issue を押下して初めての Issue チケットを作成しましょう！
+
+私は この wiki 作成の Issue チケットを作成します。
+
+タイトルと本文を記述し、右側のプロジェクト管理と連動する各種紐付けを行います。
+
+![image](https://user-images.githubusercontent.com/8575906/145519839-0a615a2c-66f0-4fe5-9830-90eb732bf68f.png)
+
+
+
+
+
+
 
 
