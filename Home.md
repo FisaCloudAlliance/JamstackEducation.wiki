@@ -5,7 +5,7 @@ GitHub と Visual Studio Code を利用して、Jamstack 開発のハンズオ�
 その際の簡単な操作手順などをこちらの wiki にまとめて　今後の勉強に役立てます！
 
 
-本日（第一回目）のアジェンダです！
+第一回目のアジェンダです！
 
 + 環境構築
     + https://www.beautiful.ai/player/-Mpp6Dv9KTsVH8aCY1Nn/Untitled-41
