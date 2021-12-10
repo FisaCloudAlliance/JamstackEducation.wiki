@@ -30,6 +30,38 @@ s-ueno ブランチが作成されました。
 ![image](https://user-images.githubusercontent.com/8575906/145518451-bc04971f-c038-4ccf-aa36-aedd7bc66982.png)
 
 
+## Visual Studio Code から　ソースコードをクローン（取得）する方法
+
+緑の Code ボタンを押下すると、小さなダイアログが表示されるので、画像のクリップボードにコピーボタンを押下します。
+
+![image](https://user-images.githubusercontent.com/8575906/145518599-884f5cc6-474a-45e1-94b1-cc078e5da43b.png)
+
+次に、Visual Studio Code を起動します
+
+![image](https://user-images.githubusercontent.com/8575906/145518717-20a024d4-cb66-471d-9c66-714b8115589f.png)
+
+この状態で F1 キー　を押下すると、コマンドベースでやりたい作業が選択できるようになります。
+
+![image](https://user-images.githubusercontent.com/8575906/145518778-95d6a74c-82a8-4e39-a829-aae99539d87e.png)
+
+Git: Clone を選択してください。
+
+![image](https://user-images.githubusercontent.com/8575906/145518843-e4efe13e-a40c-4a13-afa3-f0126010fd65.png)
+
+空白の箇所に先ほどクリップボードにコピーしたURLを張り付けて Enter を押下します。
+
+ローカルPCのフォルダー選択画面が起動するので、C:\GitHub などわかりやすいフォルダを作成して、そのフォルダを選択して　OK　してください。
+
+ソースコードが自動でダウンロードされた後に、Visual Studio Code で開きますか？といった英語のダイアログが右下に出ます
+
+画像のとおりで、 Open を押下してください。
+
+![image](https://user-images.githubusercontent.com/8575906/145519036-3eedb642-a621-4b88-9f71-c814b3107da4.png)
+
+画像の認証画面が出た場合は、
+
+![image](https://user-images.githubusercontent.com/8575906/145519120-0cf95fce-b858-4315-8c29-d7599534e00f.png)
+
 
 
 
