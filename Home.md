@@ -4,3 +4,20 @@ GitHub と Visual Studio Code を利用して、Jamstack 開発のハンズオ�
 
 その際の簡単な操作手順などをこちらの wiki にまとめて　今後の勉強に役立てます！
 
+
+本日のアジェンダです！
+
++ 環境構築
+    + https://www.beautiful.ai/player/-Mpp6Dv9KTsVH8aCY1Nn/Untitled-41
++ GitHub Organization への　参加
++ GitHub の各種機能について
++ ソースの取得とビルド
++ ソースの説明
++ ブランチ作成
++ CI-CD
+
+の流れとなります
+
+本日のサンプルソースは、OSSとして公開しているものなので、そのまま自社に持ち替えられてご利用されても大丈夫です！
+ただし、保証などはいたしかねません💦
+
