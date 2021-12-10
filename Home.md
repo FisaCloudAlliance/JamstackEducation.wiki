@@ -7,7 +7,7 @@ GitHub と Visual Studio Code を利用して、Jamstack 開発のハンズオ�
 
 第一回目のアジェンダです！
 
-+ 環境構築
++ [環境構築](https://github.com/FisaCloudAlliance/JamstackEducation/wiki/%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89)
     + https://www.beautiful.ai/player/-Mpp6Dv9KTsVH8aCY1Nn/Untitled-41
 + GitHub Organization への　参加
 + GitHub の各種機能について
