@@ -110,11 +110,27 @@ CI-CD　でも利用します。
 
 こちらは、第二回のハンズオンで利用するので、第一回目は読み飛ばしておいてください。
 
+
 # Discussion タブ
 
 こちら、GitHubの新規機能で、今までは、いろんな意見や会話を Issue ベースでやり取りしていましたが、それでは Issue が埋もれてしまうので、本質的に Issue　以外のコミュニケーション用の機能としてＧＡ　されました。
 
 今回の学習でも、何か不明点があれば、こちらに記述することで、私を含めた管理者一同が回答いたします。
+
+![image](https://user-images.githubusercontent.com/8575906/145521182-e8e921f3-f797-4bf3-97dc-08d62f60f12c.png)
+
+全体アナウンスや、アイデアの投稿、または　Q＆Aのような質問など、Issueとは切り離して全体通知する機能です。
+
+さっそく、一つ作成してみます。
+
+![image](https://user-images.githubusercontent.com/8575906/145521363-f4c05496-aea7-44b2-9af6-3185c0896191.png)
+
+カテゴリをアナウンスに設定し、タイトルと内容を記述して、Start Discussion を押下します。
+
+![image](https://user-images.githubusercontent.com/8575906/145521428-4fe43c19-db36-4bbf-91ce-e7df4bda1890.png)
+
+全体アナウンスなので、目立つ形で、このように表示されます。
+
 
 
 
