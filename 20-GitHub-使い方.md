@@ -63,6 +63,12 @@ Git: Clone を選択してください。
 ![image](https://user-images.githubusercontent.com/8575906/145519120-0cf95fce-b858-4315-8c29-d7599534e00f.png)
 
 
+YES　を押下してください。
+
+ソースコードが開発できる準備が整いつつあります
+
+![image](https://user-images.githubusercontent.com/8575906/145519214-14c87475-7a41-4996-9e0f-58938bc94814.png)
+
 
 
 
