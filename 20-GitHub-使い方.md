@@ -70,7 +70,7 @@ YES　を押下してください。
 ![image](https://user-images.githubusercontent.com/8575906/145519214-14c87475-7a41-4996-9e0f-58938bc94814.png)
 
 
-## Issue タブ
+# Issue タブ
 
 こちらが、GitHubでプロジェクト管理する際の チケット　の単位になります。
 
@@ -85,7 +85,18 @@ YES　を押下してください。
 ![image](https://user-images.githubusercontent.com/8575906/145519839-0a615a2c-66f0-4fe5-9830-90eb732bf68f.png)
 
 
++ Assignees 
+   + この作業チケットの担当者割り。複数人も可能
++ Label
+   + あとでフィルタリングしやすいように、任意のタブを使用する。（基本タグ以外にも、その場で動的に新規タグを作成可能）
++ Project
+   + かんばんボードで確認するように紐付ける場合に利用する
++ Milestone
+   + Issueをマイストーン管理する場合に利用する
 
+
+
+　
 
 
 
