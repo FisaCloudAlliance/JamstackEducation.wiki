@@ -95,6 +95,9 @@ YES　を押下してください。
    + Issueをマイストーン管理する場合に利用する
 
 
+作成すると、現在 Issue番号が #1 として発行され、状態が Open であることが確認できます。
+
+![image](https://user-images.githubusercontent.com/8575906/145520325-487c7263-b480-4b23-9abd-d5dc3043a93a.png)
 
 　
 
