@@ -99,7 +99,7 @@ YES　を押下してください。
 
 ![image](https://user-images.githubusercontent.com/8575906/145520325-487c7263-b480-4b23-9abd-d5dc3043a93a.png)
 
-　
+Issue番号は、チェックイン（Commit）する際に利用することで、このチケットと実際のソースコードの紐付けが可能になります。
 
 
 
