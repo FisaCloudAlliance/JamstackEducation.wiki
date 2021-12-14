@@ -35,3 +35,66 @@ TypeScript は JavaScript のスーパーセット（上位互換言語）とな
 この FISA サンプルの中で、一見するとわからなかったTypeScropt のソースコードについて、こちらで説明できればと思います。
 
 
+# store/IActionBase.ts　について
+
+```
+export interface IActionBase {
+    type: string;
+    [prop: string]: any;
+}
+```
+
+このソースコードも普段見慣れない記述方法になっています。
+
+とくに ` [prop: string]: any; `　の部分です。
+
+この書き方は、javascript の特性を利用しつつ、TypeScriptで型セーフに各方法の一つになります。
+
+JavaScript では、プロパティやメソッドのアクセス方法が、従来通りのアクセス方法と、型を意識しないアクセス方法の二種類があります
+
+
+**従来通りのアクセス**
+
+```
+interface IHoge {
+  myProperty: string;
+}
+const hoge: IHoge = { myProperty: "aaa" };
+console.log(hoge.myProperty);
+```
+
+hogeオブジェクトが持つ myProperty に `hoge.myProperty` としてアクセスします。これはどの言語でも共通です。
+一方で
+
+**型を意識しないアクセス**
+
+```
+interface IHoge {
+  myProperty: string;
+}
+const hoge: IHoge = { myProperty: "aaa" };
+console.log(hoge["myProperty"]);
+```
+
+hogeオブジェクトが持つ myProperty に `hoge["myProperty"]` としてプロパティ名やメソッド名を初期化子の文字として渡すことでアクセスすることもできます。
+
+TypeScriptでは、このように記述したとしても、文字からメンバーを探してタイプセーフにメンバーにアクセスできるようになります。
+
+本題に戻ると、redux の ベースとして宣言している　store/IActionBase.ts　について
+
+```
+export interface IActionBase {
+    type: string;
+    [prop: string]: any;
+}
+```
+
+状態を更新するための命令文の type とは別に、もともと宣言している全てのプロパティが利用可能とするためのダイナミックな宣言が `[prop: string]: any;`　です。
+
+これによって、IActionBase を派生した全てのオブジェクトのプロパティに型セーフにアクセスすることが可能になります。
+
+Reduxの説明はひとまずおいておいて、TypeScriptとしての構文についてご説明します。
+
+
+
+
