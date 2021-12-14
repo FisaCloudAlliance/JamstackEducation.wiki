@@ -73,3 +73,42 @@ redux の　store を利用して画面にバインドするサンプルは main
 
 ![image](https://user-images.githubusercontent.com/8575906/145914551-fb15faa3-9fbf-4da0-a46f-34fc9b4f4b55.png)
 
+### redux の基本構成
+
+redux では、各状態を宣言するため三つのファイルを宣言します。
+
+![image](https://user-images.githubusercontent.com/8575906/145920829-d8e29775-7f29-41c7-826b-2cee6dfc1d8c.png)
+
++ action.ts
++ model.ts
++ reducer.ts
+
+順を追って説明いたします。最初に定義するのは、model.ts です。
+
+こちらでは、純粋に画面で共通的に扱いたいモデルと、初期状態の二つを宣言します
+新規追加した例では
+
+```
+export interface ICard {
+  title?: string;
+  description?: string;
+}
+export interface ICards {
+  cards: ICard[];
+}
+export const initialCards: ICards = {
+  cards: [],
+};
+```
+`ICards` が 共通的に扱いたいモデルで、そのモデルが store から取得できない（初期状態）の場合の定義を `export const initialCards: ICards` として宣言します
+
+次に action.ts です。
+
+
+
+
+
+
+
+
+
