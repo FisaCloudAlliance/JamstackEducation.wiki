@@ -19,8 +19,15 @@ react hooks の組み込みのカスタムhooks で、コンポーネントに�
 
 コンポーネント指向と言われるデザインパターンが席捲しているなかで、コンポーネントに閉じた状態の保持と自動反映の機能を持ちます。
 
+一般的な画面開発においては、こちらを利用します。
+
+
 
 ## redux
+
+redux はサイト全体にかかわるステータス保持で、主にそのプロジェクトのチーフプログラマーなどが用意するものになります。
+
+仕組みなどが難しく、開発者全員がゼロから開発できる必要はありませんが、チーフプログラマーが理解して定義してもらえると、有用に使える機能の一つです。
 
 redux には大きく分けて二つの役割を持ちます
 
@@ -104,10 +111,65 @@ export const initialCards: ICards = {
 
 次に action.ts です。
 
+```
+import { ICards } from "./model";
+import { IActionBase } from "../IActionBase";
 
+interface ICardsType extends ICards, IActionBase {}
+export const UPDATE_CARDS = "UPDATE_CARDS";
+export function updateCards(state: ICards): ICardsType {
+  return {
+    type: UPDATE_CARDS,
+    ...state,
+  };
+}
 
+export const REMOVE_CARDS = "REMOVE_CARDS";
+export function remoceCardsAll(): ICardsType {
+  return {
+    type: REMOVE_CARDS,
+    cards: [],
+  };
+}
+```
 
+ここで宣言した `updateCards` 関数や `remoceCardsAll` は 各コンポーネントが状態を更新する際に呼び出すことになります。
 
+この呼び出しを受け取るのが、reducer.ts　です。
+
+その際に、純粋なモデルとセットで、どの命令を受けて何を行うのかを、モデルとは切り離して type: string としてセットで渡します。
+
+データを更新する命令と、全て削除する命令の二つを定義しています。
+
+reducer.ts　は、redux が自動的に呼び出す関数です。チーフプログラマーは、redux にこの関数を登録します。
+
+![image](https://user-images.githubusercontent.com/8575906/145933679-35acb2a3-a5fc-4ed4-81ce-a723d17df2b6.png)
+
+reducer では、指定された命令毎に適切な状態のモデルを新規で作成し、値を返す関数を作成します。
+
+```
+export function cardReducer(
+  state: ICards = initialCards,
+  action: IActionBase
+): ICards {
+  switch (action.type) {
+    case UPDATE_CARDS:
+      return { ...state, ...action };
+    case REMOVE_CARDS:
+      return { cards: [] };
+    default:
+      return state;
+  }
+}
+```
+
+この例では、命令の type が UPDATEの時と、REMOVEの時で返す値を切り替えています。
+
+また、Redux が自動的に呼び出すため、命令以外の場合の default の実装も必要です。
+
+これらをチーフプログラマーが準備することで、開発する際の利便性が向上します。
+
+二回のハンズオンで全て理解するのは難しいですが、サンプルソースがあるので、いつか時間をかけて取り込めれば幸いです。
 
 
 
