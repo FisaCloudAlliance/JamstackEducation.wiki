@@ -88,7 +88,44 @@ GUIに慣れていると不安感を覚えますが、頻繁に利用するコ�
 
 ![image](https://user-images.githubusercontent.com/8575906/149257608-598326f5-30f6-4da3-ac7a-a04534d3ca89.png)
 
+初めてインストールする場合は、キャッシュなどが聞いていないため、10分ほど時間がかかります。
 
+一度でも利用したことがあるメンバーであれば、すぐに終わります。
+
+こちらが終了した画面です。
+
+![image](https://user-images.githubusercontent.com/8575906/149257720-ac26a305-7c10-491b-a61c-133c88b7f0d5.png)
+
+
+# npm audit fix
+
+`npm install` を実行した場合は、次に　`npm audit fix`　を実行します。　これは、npm install とセットでやるものと覚えてください。
+
+npmのライブラリは、様々なOSSを組み合わせれて作成・提供されています。　OSSが内部で利用する異なるOSSの内部が利用する異なるOSS・・・・のように、複雑な構成となっており、その中では一部のライブラリが古いモジュールのまま更新がかかっていない場合などがあります。
+
+そこで自動的にnpmコマンドが判断し、古いモジュールがあるので最新化してください　というアドバイスがこの `npm audit fix`　になります。
+
+画像では、22個のうち、優先度が低いものや最新化した方がよいものなどがアドバイスされています。指示に従い、最新化しましょう
+
+![image](https://user-images.githubusercontent.com/8575906/149258082-ada31af0-0d1e-44dd-a83a-27201df452f5.png)
+
+無事に更新できました！
+
+![image](https://user-images.githubusercontent.com/8575906/149265880-be0b2a5b-d037-4295-878c-bfbcbadefeb6.png)
+
+# npm run start
+
+ここまでで、ローカル上でアプリを起動する準備が整いました。
+
+いよいよ実行です。
+
+`npm run start` コマンドを実行し、ビルドが行われてサイトがローカル上で起動することを確認します
+
+![image](https://user-images.githubusercontent.com/8575906/149266059-5e731149-5dd8-4049-aec4-a15ec0e1737f.png)
+
+無事にローカルホストでreactの開発したWEBアプリが起動できます
+
+![image](https://user-images.githubusercontent.com/8575906/149266151-474ff58d-2e59-4530-9d51-251bd19b4e9d.png)
 
 
 
