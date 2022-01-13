@@ -1,0 +1,51 @@
+# はじめに
+
+Visual Studio Code は無料で利用できる高機能エディタになります。基本的に何も拡張機能を入れていないとただのメモ帳ですが、自信の開発言語などに応じた拡張機能を入れていくことで、様々な開発言語で開発することができます。
+
+StackOverFlow　の開発ツールの人気ランキングでは、Visual Studio Code は 数年前より首位争いを繰り広げています
+
+![image](https://user-images.githubusercontent.com/8575906/149251376-998f3a27-2f6e-4c7a-a7ff-4e34a9536b5f.png)
+
+![image](https://user-images.githubusercontent.com/8575906/149251457-e9b63ca8-00f3-4c3e-ad06-114ea722857f.png)
+
+今回はこのエディタを利用して、ビルドやデバックを行う方法を学習します
+
+## GitHub で Clone したソースコードがどのブランチで作業しているか確認する
+
+GitHubでのCloneのやり方は[コチラ](https://github.com/FisaCloudAlliance/JamstackEducation/wiki/20-GitHub-%E4%BD%BF%E3%81%84%E6%96%B9#visual-studio-code-%E3%81%8B%E3%82%89%E3%82%BD%E3%83%BC%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%B3%E5%8F%96%E5%BE%97%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
+
+無事にCloneできた場合、自身がCloneしたソースコードは、どのブランチで作業しているか、まずは確認する必要があります。
+
+確認の方法は画像左下の青色でマークしている箇所で分かります
+
+![image](https://user-images.githubusercontent.com/8575906/149252720-a097a31c-c05e-4ee2-b2a8-ec33b5868fb1.png)
+
+こちらの画像では、 main となっており、main のソースコードで作業していることになります。
+
+今回は、自信のブランチで作業する必要があるため、まずは、ここをクリックして自身のブランチへ切り替えます
+
+main をクリックすると、origin/XXX のような形で、ブランチを選ぶことができます。
+
+![image](https://user-images.githubusercontent.com/8575906/149252996-840b8512-5b7e-4def-b98a-f8e591fb76bb.png)
+
+もしこのリストに自分のブランチが表示されていない場合は、ローカルのブランチリストの情報と、最新のGitHubのプロジェクトのブランチの情報が同期が取れていないので、fetchを利用して、環境の同期をとる必要があります。
+
+画像のクルクルのマークをクリックするだけで、環境の同期が取れます。
+
+![image](https://user-images.githubusercontent.com/8575906/149253177-53f6e280-2bfd-426b-ba55-e3e220443cbb.png)
+
+このように、先ほどの画像とは異なり、mainをクリックすると最新のブランチのリストが表示されるようになりました。
+
+![image](https://user-images.githubusercontent.com/8575906/149253566-44c7903f-cf61-4766-a007-fc9db8046f49.png)
+
+選択すると、無事にMainから選択した名前のブランチへ切り替わることができました
+
+![image](https://user-images.githubusercontent.com/8575906/149254031-74dad149-5ca8-45cb-8459-7e565169864f.png)
+
+
+
+
+
+
+
+
