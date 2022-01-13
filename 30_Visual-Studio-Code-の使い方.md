@@ -128,9 +128,20 @@ npmのライブラリは、様々なOSSを組み合わせれて作成・提供�
 ![image](https://user-images.githubusercontent.com/8575906/149266151-474ff58d-2e59-4530-9d51-251bd19b4e9d.png)
 
 
+ソースコードを修正すると、リアルタイムでコンパイルして、ローカルホストのブラウザに変更内容が反映されます。
+
+このスタート状態を終了する方法は、 ctr + c をターミナルで押下し、Yを選択すると終了します。
+
+![image](https://user-images.githubusercontent.com/8575906/149270207-95f6e66d-1a8c-437b-806a-12934b458373.png)
 
 
+CTR + C 
+![image](https://user-images.githubusercontent.com/8575906/149270354-93ee4727-a6cb-4bd4-a213-f37860bf3995.png)
 
+Y
+![image](https://user-images.githubusercontent.com/8575906/149270379-9c997a8b-9104-4be2-b54e-3e44e2fa2310.png)
+
+無事、終了しました。　もう一度、npm run start する場合は、ターミナルで　↑　キー　を押下すると、前回や前々回のコマンドが出てくるので、選択してEnterを押下するだけです。
 
 
 
